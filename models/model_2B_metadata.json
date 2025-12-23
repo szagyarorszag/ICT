@@ -1,0 +1,12 @@
+{
+  "model_name": "Activity Predictor (Model 2B)",
+  "model_type": "Regression",
+  "framework": "MindSpore",
+  "input_dim": 29,
+  "metrics": {
+    "MSE": 39068.51953125,
+    "RMSE": 197.65758151725421,
+    "MAE": 180.3183135986328,
+    "R2": 0.8428229689598083
+  }
+}

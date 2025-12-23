@@ -1,0 +1,50 @@
+{
+  "model_name": "Sleep Quality Scorer (Model 1A)",
+  "model_type": "Regression",
+  "framework": "MindSpore",
+  "input_dim": 27,
+  "output_dim": 1,
+  "features_used": [
+    "time_in_bed_hours_scaled",
+    "sleep_duration_hours_scaled",
+    "heart_rate_scaled",
+    "sleep_regularity_scaled",
+    "time_asleep_hours_scaled",
+    "time_before_sleep_minutes_scaled",
+    "movements_per_hour_scaled",
+    "snore_time_scaled",
+    "sleep_efficiency_scaled",
+    "lifestyle_factor_count_scaled",
+    "sleep_debt_scaled",
+    "restlessness_score_scaled",
+    "day_of_week",
+    "month",
+    "hour_started",
+    "wake_up_mood",
+    "note_coffee",
+    "note_tea",
+    "note_workout",
+    "note_stress",
+    "note_ate_late",
+    "is_weekend",
+    "is_late_start",
+    "is_early_start",
+    "did_snore",
+    "is_good_sleep",
+    "is_poor_sleep"
+  ],
+  "metrics": {
+    "MSE": 57.603519439697266,
+    "RMSE": 7.589698244310986,
+    "MAE": 6.3019208908081055,
+    "R2": 0.6656985282897949,
+    "MAPE": 8.92731174826622
+  },
+  "training_config": {
+    "learning_rate": 0.001,
+    "num_epochs": 100,
+    "batch_size": 32,
+    "optimizer": "Adam",
+    "loss_function": "MSE"
+  }
+}

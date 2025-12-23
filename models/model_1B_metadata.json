@@ -1,0 +1,79 @@
+{
+  "model_name": "Sleep Stage Classifier (Model 1B)",
+  "model_type": "Classification",
+  "framework": "MindSpore",
+  "input_dim": 27,
+  "output_dim": 4,
+  "classes": [
+    "deep",
+    "light",
+    "rem",
+    "restless"
+  ],
+  "features_used": [
+    "time_in_bed_hours_scaled",
+    "sleep_duration_hours_scaled",
+    "heart_rate_scaled",
+    "sleep_regularity_scaled",
+    "time_asleep_hours_scaled",
+    "time_before_sleep_minutes_scaled",
+    "movements_per_hour_scaled",
+    "snore_time_scaled",
+    "sleep_efficiency_scaled",
+    "lifestyle_factor_count_scaled",
+    "sleep_debt_scaled",
+    "restlessness_score_scaled",
+    "day_of_week",
+    "month",
+    "hour_started",
+    "wake_up_mood",
+    "note_coffee",
+    "note_tea",
+    "note_workout",
+    "note_stress",
+    "note_ate_late",
+    "is_weekend",
+    "is_late_start",
+    "is_early_start",
+    "did_snore",
+    "is_good_sleep",
+    "is_poor_sleep"
+  ],
+  "metrics": {
+    "accuracy": 0.754874651810585,
+    "precision": 0.5698357399461519,
+    "recall": 0.754874651810585,
+    "f1_score": 0.6494318433037096,
+    "per_class_precision": [
+      0.0,
+      0.754874651810585,
+      0.0,
+      0.0
+    ],
+    "per_class_recall": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "per_class_f1": [
+      0.0,
+      0.8603174603174604,
+      0.0,
+      0.0
+    ],
+    "per_class_support": [
+      14,
+      271,
+      28,
+      46
+    ]
+  },
+  "training_config": {
+    "learning_rate": 0.001,
+    "num_epochs": 100,
+    "batch_size": 32,
+    "optimizer": "Adam",
+    "loss_function": "CrossEntropyLoss"
+  }
+}

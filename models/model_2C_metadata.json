@@ -1,0 +1,12 @@
+{
+  "model_name": "Health Risk Scorer (Model 2C)",
+  "model_type": "Regression",
+  "framework": "MindSpore",
+  "input_dim": 29,
+  "metrics": {
+    "MSE": 31.915515899658203,
+    "RMSE": 5.649381904213787,
+    "MAE": 4.161927223205566,
+    "R2": 0.90272456407547
+  }
+}
